@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_popup_menu"
+    android:paddingVertical="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingHorizontal="8dp">
+
+            <ImageButton
+                android:id="@+id/menuBtnBack"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_arrow_back"
+                android:tint="#E8EAED" />
+
+            <ImageButton
+                android:id="@+id/menuBtnForward"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_arrow_forward"
+                android:tint="#E8EAED" />
+
+            <ImageButton
+                android:id="@+id/menuBtnBookmark"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_star_outline"
+                android:tint="#E8EAED" />
+
+            <ImageButton
+                android:id="@+id/menuBtnDownload"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_download"
+                android:tint="#E8EAED" />
+
+            <ImageButton
+                android:id="@+id/menuBtnRefresh"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_refresh"
+                android:tint="#E8EAED" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="4dp"
+            android:background="#3C4043" />
+
+        <TextView
+            android:id="@+id/itemNewTab"
+            style="@style/MenuRowText"
+            android:drawableStart="@drawable/ic_add_tab"
+            android:text="Tab baru" />
+
+        <TextView
+            android:id="@+id/itemNewIncognito"
+            style="@style/MenuRowText"
+            android:drawableStart="@drawable/ic_incognito"
+            android:text="Tab Samaran baru" />
+
+        <TextView
+            android:id="@+id/itemAddToGroup"
+            style="@style/MenuRowText"
+            android:drawableStart="@drawable/ic_group"
+            android:text="Tambahkan tab ke grup baru" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="4dp"
+            android:background="#3C4043" />
+
+        <TextView
+            android:id="@+id/itemHistory"
+            style="@style/MenuRowText"
+            android:drawableStart="@drawable/ic_history"
+            android:text="Histori" />
+
+        <TextView
+            android:id="@+id/itemClearData"
+            style="@style/MenuRowText"
+            android:drawableStart="@drawable/ic_delete"
+            android:text="Hapus data penjelajahan" />
+
+        <LinearLayout
+            android:id="@+id/itemAdBlock"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_ad_block"
+                android:tint="#E8EAED" />
+
+            <TextView
+                android:id="@+id/labelAdBlock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="Blokir iklan"
+                android:textColor="#E8EAED"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/itemForceDark"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_dark_mode"
+                android:tint="#E8EAED" />
+
+            <TextView
+                android:id="@+id/labelForceDark"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="Mode gelap web"
+                android:textColor="#E8EAED"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/itemBlockImages"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_hide_image"
+                android:tint="#E8EAED" />
+
+            <TextView
+                android:id="@+id/labelBlockImages"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="Blokir gambar"
+                android:textColor="#E8EAED"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/itemSiteControls"
+            style="@style/MenuRowText"
+            android:drawableStart="@drawable/ic_tune"
+            android:text="Kontrol situs" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="4dp"
+            android:background="#3C4043" />
+
+        <TextView
+            android:id="@+id/itemDownloads"
+            style="@style/MenuRowText"
+            android:drawableStart="@drawable/ic_download"
+            android:text="Download" />
+
+        <TextView
+            android:id="@+id/itemBookmarks"
+            style="@style/MenuRowText"
+            android:drawableStart="@drawable/ic_star_filled"
+            android:text="Bookmark" />
+
+        <TextView
+            android:id="@+id/itemRecentTabs"
+            style="@style/MenuRowText"
+            android:drawableStart="@drawable/ic_recent_tabs"
+            android:text="Tab terbaru" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="4dp"
+            android:background="#3C4043" />
+
+        <TextView
+            android:id="@+id/itemShare"
+            style="@style/MenuRowText"
+            android:drawableStart="@drawable/ic_share"
+            android:text="Bagikan..." />
+
+        <TextView
+            android:id="@+id/itemFindInPage"
+            style="@style/MenuRowText"
+            android:drawableStart="@drawable/ic_find"
+            android:text="Cari di halaman" />
+
+        <LinearLayout
+            android:id="@+id/itemTranslate"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_translate"
+                android:tint="#E8EAED" />
+
+            <TextView
+                android:id="@+id/labelTranslate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="Terjemahkan ke Indonesia..."
+                android:textColor="#E8EAED"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/itemReaderMode"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_reader"
+                android:tint="#E8EAED" />
+
+            <TextView
+                android:id="@+id/labelReaderMode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="Tampilkan Mode Baca"
+                android:textColor="#E8EAED"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/itemDesktopMode"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_desktop"
+                android:tint="#E8EAED" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_weight="1"
+                android:text="Situs desktop"
+                android:textColor="#E8EAED"
+                android:textSize="14sp" />
+
+            <CheckBox
+                android:id="@+id/checkDesktopMode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="#8AB4F8"
+                android:clickable="false"
+                android:focusable="false" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/itemShortcut"
+            style="@style/MenuRowText"
+            android:drawableStart="@drawable/ic_install_shortcut"
+            android:text="Instal dan buat pintasan" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="4dp"
+            android:background="#3C4043" />
+
+        <TextView
+            android:id="@+id/itemSettings"
+            style="@style/MenuRowText"
+            android:drawableStart="@drawable/ic_settings"
+            android:text="Setelan" />
+
+    </LinearLayout>
+</ScrollView>

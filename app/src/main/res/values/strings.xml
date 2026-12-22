@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">IndoBrowser</string>
+    <string name="url_hint">Ketik URL atau cari di Google...</string>
+    <string name="cd_home">Beranda</string>
+    <string name="cd_menu">Menu</string>
+</resources>
